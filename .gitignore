@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit local config
+.streamlit/secrets.toml
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
